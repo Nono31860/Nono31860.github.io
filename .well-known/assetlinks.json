@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.nono31860.dernierrempart",
+    "sha256_cert_fingerprints": [
+      "A3:3A:E0:7A:AC:20:F3:CA:F7:32:11:89:27:53:11:22:49:16:59:B4:0E:3D:D6:1A:41:61:64:E5:22:99:DD:9F"
+    ]
+  }
+}]
